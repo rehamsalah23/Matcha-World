@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280>
+<title>Matcha World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#" aria-label="Matcha World home">
+    <svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+      <path d="M32 54C14 48 6 30 8 12c18 0 26 14 24 42z"/>
+      <path d="M32 54c-2-28 6-42 24-42 2 18-6 36-24 42z" opacity=".75"/>
+    </svg>
+    <span>Matcha World</span>
+  </a>
+  <nav class="site-nav" aria-label="Main">
+    <a class="active" href="#">HOME</a>
+    <a href="#shop">SHOP</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+  <div class="icons">
+  <a href="#" id="headerSearch" aria-label="Search">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="13" cy="13" r="9"/><path d="M20 20l9 9"/></svg>
+  </a>
+  <a href="#" id="headerContact" aria-label="Contact us">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="M5 10l11 8 11-8"/></svg>
+  </a>
+  <a href="#" id="headerCart" aria-label="Cart">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 10h20l-1.5 18h-17z"/><path d="M11 10V8a5 5 0 0110 0v2" stroke-linecap="round"/></svg>
+    <span class="shop-cart" id="shopCart" aria-label="Cart, 0 items">0</span>
+  </a>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== الهيرو ===== -->
+  <section class="hero">
+    <div class="text">
+      <p class="tagline">PURE . NATURAL . DELICIOUS</p>
+      <h1>Matcha<br>World</h1>
+      <p class="sub">GOOD THINGS<br>START WITH MATCHA</p>
+      <a class="btn" href="#shop">SHOP NOW</a>
+    </div>
+    <video class="bg-video" src="imeg/IMG_29mat.MP4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 70C220 20 430 118 720 76 1010 34 1220 96 1440 52V120H0Z" fill="#f8f3e6"/>
+    </svg>
+  </section>
+
+  <!-- ===== قسم الشوب ===== -->
+  <section class="shop-section" id="shop">
+
+    <header class="shop-intro">
+      <div>
+        <p class="shop-eyebrow">MATCHA SHOP</p>
+        <h2>Our matcha</h2>
+      </div>
+      <p class="shop-note">Ceremonial matcha, whisked fresh to order. Drinks, sweets, and the tools to make it at home.</p>
+    </header>
+
+    <input type="radio" name="shop-filter" id="f-all" class="filter-input" checked>
+    <input type="radio" name="shop-filter" id="f-drinks" class="filter-input">
+    <input type="radio" name="shop-filter" id="f-sweets" class="filter-input">
+    <input type="radio" name="shop-filter" id="f-tools" class="filter-input">
+
+    <div class="filter-bar" role="group" aria-label="Shop filter">
+      <label for="f-all" class="filter-btn">All</label>
+      <label for="f-drinks" class="filter-btn">Matcha drinks</label>
+      <label for="f-sweets" class="filter-btn">Matcha sweets</label>
+      <label for="f-tools" class="filter-btn">Matcha tools</label>
+    </div>
+
+    <!-- وضع All: 3 بطاقات للفئات -->
+    <div class="cat-tiles">
+      <label for="f-drinks" class="cat-tile">
+        <div class="cat-img"><img src="imeg/photo_2026-12-18_11-59-46.jpg" alt=""></div>
+        <h3>Matcha drinks</h3>
+        <span>7 items</span>
+      </label>
+      <label for="f-sweets" class="cat-tile">
+        <div class="cat-img"><img src="imeg/photo_2026-12-18_11-59-40.jpg" alt=""></div>
+        <h3>Matcha sweets</h3>
+        <span>7 items</span>
+      </label>
+      <label for="f-tools" class="cat-tile">
+        <div class="cat-img"><img src="imeg/photo_2026-12-18_11-59-31.jpg" alt=""></div>
+        <h3>Matcha tools</h3>
+        <span>4 items</span>
+      </label>
+    </div>
+
+    <!-- ===== العصائر (7 أصناف) ===== -->
+    <div class="shop-category drinks">
+      <h3>Matcha drinks <span>7 items</span></h3>
+      <div class="shop-row-cards">
+        <div class="track">
+
+          <article class="shop-card" id="d1">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (6).png" alt="Iced Matcha Latte"></div>
+            <div class="shop-row"><p class="shop-name">Iced Matcha Latte</p></div>
+            <p class="shop-desc">Smooth matcha with creamy milk and ice.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">15 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="d2">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (4).png" alt="Mango Matcha"></div>
+            <div class="shop-row"><p class="shop-name">Mango Matcha</p></div>
+            <p class="shop-desc">Sweet mango blended with fresh matcha. </p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">18 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="d3">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly.png" alt="Coconut Matcha"></div>
+            <div class="shop-row"><p class="shop-name">Coconut Matcha</p></div>
+            <p class="shop-desc">Creamy coconut with refreshing matcha. </p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">18 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="d4">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly_RemoveBackground.png" alt="Strawberry Matcha"></div>
+            <div class="shop-row"><p class="shop-name">Strawberry Matcha</p></div>
+            <p class="shop-desc"> Sweet strawberries mixed with smooth matcha. </p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">18 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="d5">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (22).png" alt="Blueberry Matcha"></div>
+            <div class="shop-row"><p class="shop-name">Blueberry Matcha</p></div>
+            <p class="shop-desc"> Juicy blueberries with creamy matcha.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">18 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="d6">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (23).png" alt="Chocolate Matcha"></div>
+            <div class="shop-row"><p class="shop-name">Chocolate Matcha</p></div>
+            <p class="shop-desc">Rich chocolate meets earthy matcha.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">20 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="d7">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (24).png" alt="Cherry Matcha"></div>
+            <div class="shop-row"><p class="shop-name">Cherry Matcha</p></div>
+            <p class="shop-desc"> Sweet cherry blended with fresh matcha</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">18 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+      <div class="slider-nav">
+        <span class="slider-arrow arrow-left" aria-label="Previous drinks">‹</span>
+        <span class="slider-arrow arrow-right" aria-label="Next drinks">›</span>
+      </div>
+    </div>
+
+    <!-- ===== الحلويات (7 أصناف) ===== -->
+    <div class="shop-category sweets">
+      <h3>Matcha sweets <span>7 items</span></h3>
+      <div class="shop-row-cards">
+        <div class="track">
+
+          <article class="shop-card" id="s1">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (7).png" alt="Matcha Cookies"></div>
+            <div class="shop-row"><p class="shop-name">Matcha Cookies</p></div>
+            <p class="shop-desc">Soft cookies with rich matcha flavor.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">8 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="s2">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (8).png" alt="Matcha Cupcake"></div>
+            <div class="shop-row"><p class="shop-name">Matcha Cupcake</p></div>
+            <p class="shop-desc"> Fluffy cupcake topped with matcha cream.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">10 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="s3">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (9).png" alt="Matcha Cheesecake"></div>
+            <div class="shop-row"><p class="shop-name">Matcha Cheesecake</p></div>
+            <p class="shop-desc">Creamy cheesecake with a matcha twist.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">15 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="s4">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (10).png" alt="Matcha Tiramisu"></div>
+            <div class="shop-row"><p class="shop-name">Matcha Tiramisu</p></div>
+            <p class="shop-desc">Creamy layers with matcha and biscuits.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">16 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="s5">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (26).png" alt="Matcha Cinnabon"></div>
+            <div class="shop-row"><p class="shop-name">Matcha Cinnabon</p></div>
+            <p class="shop-desc"> Soft cinnamon rolls with matcha glaze.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">12 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="s6">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (25).png" alt="Matcha Macarons"></div>
+            <div class="shop-row"><p class="shop-name">Matcha Macarons</p></div>
+            <p class="shop-desc">Delicate macarons filled with matcha cream.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">8 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card" id="s7">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (27).png" alt="Matcha Brownies"></div>
+            <div class="shop-row"><p class="shop-name">Matcha Brownies</p></div>
+            <p class="shop-desc">Rich, fudgy brownies with matcha flavor.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">10 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+      <div class="slider-nav">
+        <span class="slider-arrow arrow-left" aria-label="Previous sweets">‹</span>
+        <span class="slider-arrow arrow-right" aria-label="Next sweets">›</span>
+      </div>
+    </div>
+
+    <!-- ===== الأدوات (4 أصناف) ===== -->
+    <div class="shop-category tools">
+      <h3>Matcha tools <span>4 items</span></h3>
+      <div class="shop-row-cards">
+        <div class="track">
+
+          <article class="shop-card">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (11).png" alt="Bamboo Chasen Whisk"></div>
+            <div class="shop-row"><p class="shop-name">Bamboo Chasen Whisk</p></div>
+            <p class="shop-desc"> Traditional bamboo whisk for smooth matcha.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot"> 25 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (12).png" alt="Ceramic Matcha Bowl"></div>
+            <div class="shop-row"><p class="shop-name">Ceramic Matcha Bowl</p></div>
+            <p class="shop-desc">Handmade bowl with a wide base for whisking.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">8 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (13).png" alt="Bamboo chashaku"></div>
+            <div class="shop-row"><p class="shop-name">Bamboo chashaku</p></div>
+            <p class="shop-desc">Precise scoop for measuring matcha powder.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">30 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="liquid-clip">
+              <div class="liquid-body">
+                <svg class="liquid-wave w1" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 0 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+                <svg class="liquid-wave w2" viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M0 14 Q25 28 50 14 T100 14 T150 14 T200 14 V28 H0Z"/></svg>
+              </div>
+              <span class="bubble" style="--s:8px; --l:12%; --t:3s; --d:0s"></span>
+              <span class="bubble" style="--s:5px; --l:45%; --t:2.4s; --d:.6s"></span>
+              <span class="bubble" style="--s:10px; --l:78%; --t:3.6s; --d:1.1s"></span>
+            </div>
+            <div class="shop-icon"><img src="imeg/Firefly (14).png" alt="Matcha tin"></div>
+            <div class="shop-row"><p class="shop-name">Matcha tin, 100 g</p></div>
+            <p class="shop-desc">Ceremonial grade matcha in an airtight tin.</p>
+            <div class="shop-foot">
+              <span class="shop-price-foot">45 LYD</span>
+              <div class="icon-row">
+                <span class="icon-btn" aria-label="Add to cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg></span>
+                <span class="icon-btn" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ===== لوحة السلة ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-label="Your cart">
+    <div class="cart-head">
+      <h2>Your Cart</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">0 LYD</span></div>
+      <button class="btn" id="cartOrder" type="button">Order on WhatsApp</button>
+      <button class="cart-clear" id="cartClear" type="button">Clear cart</button>
+      <p class="cart-note" id="cartNote" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <!-- ===== نافذة الحساب ===== -->
+  <div class="auth-modal lit" id="authModal" role="dialog" aria-modal="true" aria-label="Account">
+    <div class="auth-scene">
+      <button class="auth-cup" id="authCup" type="button" aria-pressed="true" aria-label="Toggle glow">
+        <svg viewBox="0 0 160 160" aria-hidden="true">
+          <path class="steam s1" d="M58 58c-8-10 8-16 0-28"/>
+          <path class="steam s2" d="M80 56c-8-10 8-16 0-28"/>
+          <path class="steam s3" d="M102 58c-8-10 8-16 0-28"/>
+          <g class="bowl">
+            <path d="M20 72H140C140 120 112 142 80 142C48 142 20 120 20 72Z" fill="#f8f3e6" stroke="#2c4a2a" stroke-width="2.5"/>
+            <path d="M30 100C60 112 100 112 130 100" fill="none" stroke="#a8b98a" stroke-width="3" stroke-linecap="round"/>
+            <ellipse cx="80" cy="72" rx="60" ry="12" fill="#8fb06a" stroke="#2c4a2a" stroke-width="2.5"/>
+            <g class="foam">
+              <ellipse cx="80" cy="72" rx="40" ry="7" fill="#a8c783"/>
+              <path d="M52 72c10-6 22 6 34-1s16 3 24-1" fill="none" stroke="#d3ead8" stroke-width="2" stroke-linecap="round"/>
+            </g>
+          </g>
+          <rect x="56" y="142" width="48" height="9" rx="3" fill="#2c4a2a"/>
+        </svg>
+      </button>
+
+      <div class="auth-card-wrap">
+        <div class="auth-card" id="authCard">
+          <button class="auth-close" id="authClose" type="button" aria-label="Close">&times;</button>
+          <div class="auth-brand">
+            <svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M32 54C14 48 6 30 8 12c18 0 26 14 24 42z"/><path d="M32 54c-2-28 6-42 24-42 2 18-6 36-24 42z" opacity=".75"/></svg>
+            <span>Matcha World</span>
+          </div>
+          <!-- نموذج التواصل -->
+          <form id="contactForm" data-view="contact" novalidate>
+            <h2>Get in touch</h2>
+            <input class="auth-input" type="text" name="firstName" placeholder="First name" autocomplete="given-name" required>
+            <input class="auth-input" type="email" name="email" placeholder="Email" autocomplete="email" required>
+            <textarea class="auth-input" name="message" rows="4" placeholder="Message" required></textarea>
+            <p class="auth-error" aria-live="polite"></p>
+            <button class="auth-submit" type="submit">Send message</button>
+          </form>
+          <!-- بعد الإرسال -->
+          <div id="thanksView" data-view="thanks" hidden>
+            <h2 id="thanksName">Thank you!</h2>
+            <p class="auth-account-phone" id="thanksText"></p>
+            <button class="auth-submit" id="thanksClose" type="button">Close</button>
+            <p class="auth-switch"><button class="auth-link" id="thanksAgain" type="button">Send another message</button></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!-- ===== SIGNATURE DUO ===== -->
+  <section class="duo" id="duo" aria-label="Signature drinks">
+    <svg class="duo-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0H1440V30C1200 80 960 6 720 36S240 70 0 26Z" fill="#f8f3e6"/>
+    </svg>
+
+    <div class="duo-head">
+      <p class="shop-eyebrow">SIGNATURE PICKS</p>
+      <h2>Four favorites,<br>one perfect sip</h2>
+    </div>
+
+    <div class="duo-stage" id="duoStage" tabindex="0" aria-label="Signature drinks. Use the arrows to switch.">
+      <div class="duo-glow" aria-hidden="true"></div>
+      <div class="duo-ring">
+        <button class="duo-cup" type="button"
+                data-name="Matcha Duo Carrier"
+                data-desc="Two cups, one matcha moment."
+                data-price="25 LYD">
+          <span class="duo-float"><img src="imeg/Firefly (15).png" alt="Strawberry Matcha"></span>
+        </button>
+        <button class="duo-cup" type="button"
+                data-name="Matcha Party Box"
+                data-desc="Four refreshing matcha drinks to go."
+                data-price="40 LYD">
+          <span class="duo-float"><img src="imeg/Firefly (16).png" alt="Mango Matcha"></span>
+        </button>
+        <button class="duo-cup" type="button"
+                data-name="Matcha Premium Gift Set"
+                data-desc="A complete matcha kit ith premium tools."
+                data-price="50 LYD">
+          <span class="duo-float"><img src="imeg/Firefly (18).png" alt="Iced Matcha Latte"></span>
+        </button>
+        <button class="duo-cup" type="button"
+                data-name="Matcha Café Bundle"
+                data-desc="A perfect matcha treat with a stylish takeaway set."
+                data-price="35 LYD">
+          <span class="duo-float"><img src="imeg/Firefly (19).png" alt="Coconut Matcha"></span>
+        </button>
+      </div>
+      <button class="slider-arrow duo-arrow duo-prev" type="button" aria-label="Previous drink">&#8249;</button>
+      <button class="slider-arrow duo-arrow duo-next" type="button" aria-label="Next drink">&#8250;</button>
+    </div>
+
+    <div class="duo-info" id="duoInfo" aria-live="polite">
+      <h3 class="duo-name" id="duoName">Strawberry Matcha</h3>
+      <p class="duo-desc" id="duoDesc">Oat milk, fresh strawberry and ceremonial matcha, shaken cold until silky.</p>
+      <div class="duo-buy">
+        <span class="duo-price" id="duoPrice">$5.25</span>
+<div class="duo-actions">
+  <button class="duo-icon" id="duoAdd" type="button" aria-label="Add this drink to the cart">
+    <svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/><path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></svg>
+  </button>
+  <button class="duo-icon" id="duoFav" type="button" aria-label="Favorite this drink" aria-pressed="false">
+    <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+  </button>
+</div>
+      </div>
+    </div>
+    <div class="duo-dots" id="duoDots"></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about-hero" id="about">
+    <div class="text">
+      <p class="eyebrow">ABOUT US</p>
+      <h1>Our story</h1>
+      <p>Matcha World started with one simple idea: bringing ceremonial matcha into everyday life—through drinks, sweets, and the tools to whisk it at home.</p>
+    </div>
+    <div class="hero-panel">
+      <video src="imeg/9432010_pin.mp4" autoplay muted loop playsinline></video>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="text">
+      <h2>How it began</h2>
+      <p>We fell in love with matcha for its color, quiet ritual, and depth. Every drink and dessert we make starts with that same unhurried care.</p>
+      <p>Today we serve fresh matcha drinks, small-batch sweets, and the essentials to whisk a bowl at home.</p>
+    </div>
+    <div class="side">
+      <div class="box"><h3>Our promise</h3><p> Stone-ground matcha, whisked to order.</p></div>
+      <div class="box pink"><h3>Our kitchen</h3><p> Fresh, handmade batches every day.</p></div>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="values-head">
+      <h2 class="section-title">What we value</h2>
+      <p>Three things guide every cup, every sweet, and every tool we sell.</p>
+    </div>
+    <div class="values-row">
+      <div class="value">
+        <span class="tag">Quality</span>
+        <div><h3>Ceremonial grade</h3><p>Carefully selected leaves for bright color and a smooth, balanced finish.
+</p></div>
+      </div>
+      <div class="value">
+        <span class="tag">Freshness</span>
+        <div><h3>Made to order</h3><p>Whisked fresh after you order—never pre-poured or sitting on a shelf.
+</p></div>
+      </div>
+      <div class="flip">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><h3>Made with care</h3><p>Hover to see more.</p></div>
+          <div class="flip-face flip-back"><h3>Made with care</h3><p>Our tools are chosen for balance and durability, so the whisking feels right.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><span class="num">7</span><span class="label">Matcha drinks</span></div>
+    <div class="stat"><span class="num">7</span><span class="label">Matcha sweets</span></div>
+    <div class="stat"><span class="num">4</span><span class="label">Matcha tools</span></div>
+    <div class="stat"><span class="num">100%</span><span class="label">Ceremonial matcha</span></div>
+  </section>
+
+  <section class="team">
+    <div class="team-head"><h2 class="section-title">The people behind it</h2></div>
+    <div class="team-row">
+          <div class="member"><div class="avatar"><img src="imeg/Firefly (28).png" alt="Founder"></div><h3>Founder</h3><p>Selects every matcha blend and keeps the recipes true to our roots.</p></div>
+      <div class="member"><div class="avatar"><img src="imeg/Firefly (29).png" alt="Kitchen lead"></div><h3>Kitchen lead</h3><p>Prepares every drink, sweet, and tasting batch with care</p></div>
+      <div class="member"><div class="avatar"><img src="imeg/Firefly (30).png" alt="Customer care"></div><h3>Customer care</h3><p>Answers your questions and helps you pick the right tools</p></div>
+    </div>
+  </section>
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-head">
+      <p class="shop-eyebrow">CONTACT US</p>
+      <h2>Come say hello</h2>
+      <p>Questions about an order, or want a tasting? Reach out anytime.</p>
+    </div>
+
+    <div class="contact-body">
+      <div class="arch-list">
+        <div class="arch-card">
+          <span class="arch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <h3>Visit the shop</h3>
+          <p>Mon to Sat, 9 AM to 9 PM<br>Downtown, Main Street</p>
+        </div>
+        <div class="arch-card">
+          <span class="arch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+          <h3>Call us</h3>
+          <p>+00 000 000 000<br>Daily, 9 AM to 10 PM</p>
+        </div>
+        <div class="arch-card">
+          <span class="arch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <h3>Email</h3>
+          <p>hello@matchaworld.example<br>We reply within a day</p>
+        </div>
+                <div class="arch-card">
+          <span class="arch-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="clock-min" d="M12 12V7"/><path class="clock-hr" d="M12 12l3 2"/></svg></span>
+          <h3>Tasting hours</h3>
+          <p>Saturdays, 11 AM to 2 PM<br>Book a seat ahead</p>
+        </div>
+
+      </div>
+    </div>
+        <div class="gt-cta"><button class="gt-open" type="button" data-open-contact>GET IN TOUCH</button></div>
+  </section>
+
+</main>
+
+<footer class="footer-bar"><p>© Matcha World. All rights reserved.</p></footer>
+<!-- ===== البحث ===== -->
+<div class="search-overlay" id="searchOverlay" aria-hidden="true">
+  <div class="search-box" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-field">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="13" r="9"/><path d="M20 20l9 9"/></svg>
+      <input id="searchInput" type="search" placeholder="Search drinks, sweets, tools..." autocomplete="off" aria-label="Search">
+      <button class="search-close" id="searchClose" type="button" aria-label="Close search">&times;</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
