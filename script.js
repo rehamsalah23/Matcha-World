@@ -1,4 +1,4 @@
-  (function () {
+(function () {
        var cart = document.getElementById("shopCart");
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         var FLY_ANIMATION = false;   // true: الصنف يطير للسلة | false: بدون طيران (يطلع تنبيه "Added to cart")
