@@ -1,4 +1,4 @@
-:root {
+  :root {
     --beige: #efe5cf;
     --beige-light: #f8f3e6;
     --pistachio: #D3EAD8;
@@ -758,133 +758,96 @@
   .shop-price-foot, .icon-row { opacity: 1; visibility: visible; transition-delay: 0s; }
   .shop-row-cards:has(.shop-card:hover) .shop-card:not(:hover) { opacity: 1; filter: none; }
 }
-
 /* =====================================================================
-   RESPONSIVE — تصميم التليفون والتاب (الكمبيوتر ما يتغير)
-   تاب/تليفون: حتى 960px  |  تليفون: حتى 600px  |  صغير: حتى 380px
-   كل الكويري هنا في آخر الملف عشان تغلب اللي قبلها.
+   التليفون والتاب: عرض التصميم 560px (سطر الـ viewport في index.html: width=560)
+   نفس تقسيمة اللابتوب (العناصر جنب بعض)، وكل قسم يملا الشاشة كأنه صفحة.
+   الكمبيوتر ما يتغير.
    ===================================================================== */
-@media (max-width: 960px) {
-  /* يمنع السكرول الأفقي (لوحة السلة مخبية برا الشاشة) */
-  html, body { overflow-x: hidden; max-width: 100%; }
-
-  /* الهيدر: اللوغو واليكونات فوق، والقائمة تحتهم */
-  .site-header { gap: 10px 16px; padding: 14px 5vw 12px; }
-  .brand { gap: 12px; }
-  .brand svg { width: 38px; height: 38px; }
-  .brand span { font-size: 1.55rem; }
-  .icons { margin-left: auto; gap: 16px; }
-  .icons svg { width: 28px; height: 28px; }
-  .site-nav { order: 3; flex: 1 0 100%; max-width: none; margin: 0; justify-content: space-between; padding: 4px 2px 0; }
-  .site-nav a { font-size: .9rem; }
-
-  /* الهيرو: الكلام فوق والفيديو ورا */
-  .hero { flex-direction: column; align-items: flex-start; justify-content: flex-start; min-height: max(600px, 112vw); padding: 44px 7vw 130px; }
-  .hero .text { flex: none; }
-  .bg-video { object-fit: cover; object-position: 62% 30%; }
-  .hero h1 { margin-bottom: 18px; }
-  .sub { margin-bottom: 24px; }
-  .btn { padding: 14px 46px; }
-
-  /* الشوب */
-  .shop-section { padding: 56px 6vw 60px; }
-  .shop-intro { flex-direction: column; align-items: flex-start; gap: 14px; margin-bottom: 30px; }
-  .shop-note { max-width: none; text-align: left; }
-  .filter-bar { gap: 8px 26px; margin-bottom: 34px; }
-  .filter-btn { font-size: .95rem; }
-
-  /* أقسام All: بطاقات تتحرك بالسحب جنب بعض */
-  .cat-tiles { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; gap: 16px; margin: 0 -6vw 8px; padding: 6px 6vw 26px; scroll-snap-type: x mandatory; scroll-padding-left: 6vw; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .cat-tiles::-webkit-scrollbar { display: none; }
-  .cat-tile { flex: 0 0 min(290px, 70vw); scroll-snap-align: start; }
-  .cat-img { height: 210px; }
-
-  /* صفوف الأصناف: جنب بعض وتتحرك بالإصبع، بدل الأسهم */
-  .shop-category { margin-bottom: 48px; }
-  .shop-category h3 { font-size: 1.6rem; }
-  .shop-row-cards { overflow-x: auto; overflow-y: hidden; margin: 0 -6vw; padding: 56px 6vw 34px; scroll-snap-type: x mandatory; scroll-padding-left: 6vw; touch-action: pan-x pan-y; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .shop-row-cards::-webkit-scrollbar { display: none; }
-  .track, .tools .track { width: max-content; flex-wrap: nowrap; translate: none !important; }
-  .shop-card, .tools .shop-card { flex: 0 0 min(250px, 68vw); scroll-snap-align: start; }
-  .slider-nav { display: none; }
-
-  /* Signature */
-  .duo { padding: 110px 6vw 70px; }
-  .duo-arrow { width: 40px; height: 40px; margin-top: -20px; }
-
-  /* About */
-  .about-hero { flex-direction: column; align-items: flex-start; gap: 28px; padding: 56px 6vw 64px; }
-  .about-hero .text { flex: none; }
-  .hero-panel { flex: none; width: min(100%, 420px); height: 300px; margin: 0 auto; }
-  .story { flex-direction: column; align-items: stretch; gap: 28px; padding: 60px 6vw; }
-  .story .text { flex: none; }
-  .story .side { flex: none; }
-  .values { padding: 60px 6vw; }
-  .values-head { flex-direction: column; align-items: flex-start; margin-bottom: 28px; }
-  .values-head p { text-align: left; max-width: none; }
-  .values-row { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
-  .value, .flip { height: 200px; }
-  .stats { grid-template-columns: repeat(2, 1fr); gap: 34px 20px; padding: 56px 6vw; }
-  .team { padding: 60px 6vw; }
-  .team-row { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 34px 20px; }
-
-  /* Contact */
-  .contact { padding: 60px 6vw 80px; }
-  .contact-head { margin-bottom: 36px; }
-  .contact-body { flex-direction: column; align-items: stretch; gap: 28px; }
-  .arch-list { grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  .contact-form { flex: none; margin-top: 28px; padding: 30px 22px; }
-}
-
-@media (max-width: 600px) {
-  .hero { min-height: max(560px, 128vw); }
-  .tagline { font-size: .8rem; letter-spacing: .12em; }
-  .sub { font-size: 1.1rem; }
-  .shop-card, .tools .shop-card { flex-basis: min(240px, 72vw); }
-  .arch-list { grid-template-columns: 1fr; gap: 16px; }
-  .arch-card { border-radius: 170px 170px 24px 24px; padding: 48px 22px 28px; }
-  .stat .num { font-size: 2.6rem; }
-  .avatar { width: 130px; height: 130px; }
-  .shop-cart { right: 16px; bottom: 16px; width: 52px; height: 52px; }
-  .footer-bar { padding: 22px 6vw; text-align: center; }
-}
-
-@media (max-width: 380px) {
-  .brand span { font-size: 1.35rem; }
-  .btn { padding: 13px 38px; }
-  .hero h1 { font-size: 2.7rem; }
-}
-
-/* قلب البطاقة باللمس (بدل hover) */
+html, body { overflow-x: hidden; }
 @media (hover: none) {
   .flip:active .flip-inner { transform: rotateY(180deg); }
 }
 
-/* تاب: بطاقات الأقسام التلاتة جنب بعض كاملة */
-@media (min-width: 601px) and (max-width: 960px) {
-  .cat-tiles { overflow: visible; margin: 0 0 40px; padding: 0; }
-  .cat-tile { flex: 1 1 0; min-width: 0; }
-  .cat-img { height: 170px; }
-  .cat-tile h3 { font-size: 1.25rem; }
-}
+@media (max-width: 720px) {
+  /* الهيدر: اللوغو واليكونات فوق، والقائمة تحتهم */
+  .site-header { gap: 10px 16px; padding: 14px 6vw 12px; }
+  .brand svg { width: 40px; height: 40px; }
+  .brand span { font-size: 1.7rem; }
+  .icons { margin-left: auto; }
+  .site-nav { order: 3; flex: 1 0 100%; max-width: none; margin: 0; justify-content: space-between; padding-top: 4px; }
 
-/* نافذة التواصل: الكوب فوق والبطاقة تحته على الشاشات الصغيرة */
-@media (max-width: 760px) {
+  /* الهيرو: صفحة كاملة */
+    .hero { flex-direction: column; align-items: flex-start; justify-content: flex-start; min-height: 700px; padding: 56px 8vw 0; }
+  .hero .text { flex: none; }
+  .bg-video { top: auto; bottom: 0; height: auto; aspect-ratio: 848 / 464; object-fit: cover; object-position: center; }
+  .wave { height: 70px; }
+
+  /* كل قسم = صفحة تملا الشاشة والمحتوى في النص */
+  .shop-section, .duo, .about-hero, .story, .values, .team, .contact { min-height: 100svh; }
+  .shop-section, .duo, .values, .team, .contact { display: flex; flex-direction: column; justify-content: center; }
+  .stats { min-height: 55svh; align-content: center; }
+  .about-hero, .story { align-items: center; flex-wrap: nowrap; gap: 4vw; }
+
+  /* الشوب: بطاقات الأقسام التلاتة جنب بعض */
+  .shop-section { padding: 70px 8vw; }
+  .shop-intro { margin-bottom: 30px; }
+  .shop-note { max-width: 230px; font-size: .9rem; }
+  .filter-bar { gap: 10px 22px; margin-bottom: 34px; }
+  .cat-tiles { gap: 14px; margin-bottom: 20px; }
+  .cat-tile { flex: 1 1 0; min-width: 0; padding: 12px; border-radius: 18px; }
+  .cat-img { height: 120px; border-radius: 12px; }
+  .cat-tile h3 { font-size: 1rem; }
+  .cat-tile span { font-size: .78rem; }
+
+  /* صفوف الأصناف: جنب بعض وتتحرك بالسحب */
+  .shop-category { margin-bottom: 20px; }
+  .shop-row-cards { overflow-x: auto; overflow-y: hidden; margin: 0 -8vw; padding: 56px 8vw 34px; scroll-snap-type: x mandatory; scroll-padding-left: 8vw; touch-action: pan-x pan-y; scrollbar-width: none; }
+  .shop-row-cards::-webkit-scrollbar { display: none; }
+  .track, .tools .track { width: max-content; flex-wrap: nowrap; translate: none !important; }
+  .shop-card, .tools .shop-card { flex: 0 0 200px; scroll-snap-align: start; }
+  .slider-nav { display: none; }
+
+  /* Signature (الأربعة اللي يلفو) */
+  .duo { padding: 80px 6vw 70px; }
+  .duo-stage, .duo-info { width: 100%; }
+
+  /* About + How it began: كلام يسار وفيديو/صناديق يمين */
+  .about-hero { padding: 70px 8vw; }
+  .about-hero .text { flex: 1 1 52%; min-width: 0; }
+  .about-hero h1 { font-size: clamp(2.4rem, 9vw, 3.6rem); margin-bottom: 14px; }
+  .about-hero p { font-size: 1rem; }
+  .hero-panel { flex: 0 0 40%; width: 40%; height: auto; aspect-ratio: 1; min-width: 0; }
+  .story { padding: 70px 8vw; }
+  .story .text { flex: 1 1 52%; min-width: 0; }
+  .story p { font-size: .95rem; }
+  .story .side { flex: 0 0 40%; min-width: 0; gap: 12px; }
+  .story .side .box { padding: 16px; }
+
+  /* القيم */
+  .values { padding: 70px 8vw; }
+  .values-head { margin-bottom: 28px; }
+  .values-row { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .flip { grid-column: 1 / -1; }
+  .value, .flip { height: 190px; }
+  .value { padding: 20px; }
+
+  /* الأرقام والفريق */
+  .stats { gap: 12px; padding: 50px 6vw; }
+  .stat .num { font-size: 2.3rem; }
+  .stat .label { font-size: .8rem; }
+  .team { padding: 70px 8vw; }
+  .team-row { gap: 14px; }
+  .avatar { width: 110px; height: 110px; }
+  .member h3 { font-size: 1rem; }
+  .member p { font-size: .82rem; }
+
+  /* Contact: بطاقتين جنب بعض */
+  .contact { padding: 70px 8vw; }
+  .contact-head { margin-bottom: 36px; }
+  .arch-list { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .arch-card { padding: 44px 16px 26px; }
+
+  /* نافذة التواصل */
   .auth-scene { flex-direction: column; gap: 6px; }
   .auth-cup { width: 110px; }
-  .auth-card { padding: 44px 24px 30px; }
-}
-
-/* =====================================================================
-   تقسيمة التليفون: كل قسم له مساحته ومسافاته، وعناوين الأقسام في النص
-   ===================================================================== */
-@media (max-width: 600px) {
-  .hero { min-height: max(600px, calc(100svh - 110px)); }              /* الهيرو يملا الشاشة */
-  .shop-section, .values, .team, .story { padding-top: 64px; }
-  .shop-intro { align-items: center; text-align: center; }               /* عنوان الشوب في النص */
-  .shop-note { text-align: center; }
-  .values-head { align-items: center; text-align: center; }
-  .values-head p { text-align: center; }
-  .duo { padding-top: 120px; }                                           /* مسافة واضحة بعد الشوب */
-  .stats { padding-top: 64px; padding-bottom: 64px; }
 }
