@@ -767,7 +767,6 @@ html, body { overflow-x: hidden; }
 @media (hover: none) {
   .flip:active .flip-inner { transform: rotateY(180deg); }
 }
-
 @media (max-width: 720px) {
   /* الهيدر: اللوغو واليكونات فوق، والقائمة تحتهم */
   .site-header { gap: 10px 16px; padding: 14px 6vw 12px; }
@@ -777,9 +776,11 @@ html, body { overflow-x: hidden; }
   .site-nav { order: 3; flex: 1 0 100%; max-width: none; margin: 0; justify-content: space-between; padding-top: 4px; }
 
   /* الهيرو: صفحة كاملة */
-    .hero { flex-direction: column; align-items: flex-start; justify-content: flex-start; min-height: 700px; padding: 56px 8vw 0; }
-  .hero .text { flex: none; }
-  .bg-video { top: auto; bottom: 0; height: auto; aspect-ratio: 848 / 464; object-fit: cover; object-position: center; }
+   .hero { flex-direction: row; align-items: center; justify-content: flex-start; min-height: 580px; padding: 40px 8vw 110px; }
+  .hero .text { flex: 0 0 52%; max-width: 52%; }
+  .bg-video { inset: auto; right: -30%; top: 46%; transform: translateY(-50%); width: 135%; height: auto; aspect-ratio: 848 / 464; object-fit: cover; object-position: center; }
+  .tagline { font-size: .8rem; letter-spacing: .1em; }
+  .hero .btn { padding: 14px 40px; white-space: nowrap; }
   .wave { height: 70px; }
 
   /* كل قسم = صفحة تملا الشاشة والمحتوى في النص */
