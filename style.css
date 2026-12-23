@@ -1124,3 +1124,5 @@ html, body { overflow-x: hidden; }
   .arch-list { grid-template-columns: repeat(2, 116px); justify-content: center; gap: 12px; }
   .arch-card { aspect-ratio: auto; height: 152px; padding: 18px 8px 10px; border-radius: 58px 58px 10px 10px; text-align: center; }
 }
+html, body { overflow-x: clip; }
+.site-header { position: sticky; top: 0; z-index: 45; }
