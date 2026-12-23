@@ -1195,3 +1195,39 @@ html, body { overflow-x: clip; }
   }
 
 }
+/* ===== ضبط حجم نافذة التواصل والصحن ===== */
+
+@media (max-width: 720px) {
+
+  /* تصغير النافذة شوية */
+  .auth-card-wrap {
+    width: min(310px, calc(100vw - 40px)) !important;
+  }
+
+  .auth-card {
+    min-height: 410px !important;
+    padding: 42px 20px 26px !important;
+  }
+
+  /* تكبير صحن الماتشا */
+  .auth-cup {
+    width: 82px !important;
+    max-width: 82px;
+  }
+
+  /* تقليل المسافة بين الصحن والنافذة */
+  .auth-scene {
+    gap: 5px;
+  }
+
+  /* تصغير الحقول بشكل متناسق */
+  .auth-card .auth-input {
+    padding: 10px 14px;
+    margin-bottom: 9px;
+  }
+
+  .auth-card textarea.auth-input {
+    height: 85px;
+  }
+
+}
