@@ -765,3 +765,50 @@
       });
     });
   })();
+// التليفون: الأسهم تمشي صورتين في كل ضغطة
+document.querySelectorAll(".shop-category").forEach(function (cat) {
+  var row = cat.querySelector(".shop-row-cards");
+  [[".arrow-left", -1], [".arrow-right", 1]].forEach(function (p) {
+    var arrow = cat.querySelector(p[0]);
+    if (row && arrow) arrow.addEventListener("click", function () {
+      if (window.matchMedia("(max-width: 720px)").matches) row.scrollBy({ left: p[1] * (row.clientWidth - 20), behavior: "smooth" });
+    });
+  });
+});
+
+// التليفون: أسهم لمربعات الأقسام
+(function () {
+  var tiles = document.querySelector(".cat-tiles");
+  if (!tiles) return;
+  var nav = document.createElement("div");
+  nav.className = "slider-nav cat-nav";
+  [["‹", -1, "Previous"], ["›", 1, "Next"]].forEach(function (a) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "slider-arrow";
+    b.textContent = a[0];
+    b.setAttribute("aria-label", a[2]);
+    b.onclick = function () { tiles.scrollBy({ left: a[1] * tiles.clientWidth * 0.6, behavior: "smooth" }); };
+    nav.appendChild(b);
+  });
+  tiles.after(nav);
+})();
+
+// التليفون: أسهم لأدوات الماتشا
+(function () {
+  var cat = document.querySelector(".shop-category.tools");
+  var row = cat && cat.querySelector(".shop-row-cards");
+  if (!row) return;
+  var nav = document.createElement("div");
+  nav.className = "slider-nav tools-nav";
+  [["‹", -1, "Previous"], ["›", 1, "Next"]].forEach(function (a) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "slider-arrow";
+    b.textContent = a[0];
+    b.setAttribute("aria-label", a[2]);
+    b.onclick = function () { row.scrollBy({ left: a[1] * (row.clientWidth - 20), behavior: "smooth" }); };
+    nav.appendChild(b);
+  });
+  cat.appendChild(nav);
+})();
