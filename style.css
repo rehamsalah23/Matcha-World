@@ -1126,3 +1126,8 @@ html, body { overflow-x: hidden; }
 }
 html, body { overflow-x: clip; }
 .site-header { position: sticky; top: 0; z-index: 45; }
+/* ===== البار أعلى شويا ===== */
+.site-header { padding-top: 8px; padding-bottom: 14px; }
+@media (max-width: 720px) {
+  .site-header { padding-top: 6px; padding-bottom: 10px; row-gap: 10px; }
+}
